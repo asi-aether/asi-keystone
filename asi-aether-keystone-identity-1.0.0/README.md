@@ -6,6 +6,10 @@ its PHP headers as the **ASI Authenticate Node API**; this documentation uses
 the repository's Keystone Identity name and does not infer a production
 deployment or a final product naming decision.
 
+The configured production hostname is
+`https://aether-keystone-identity.arybit.co.ke`. This target does not verify
+deployment or reachability.
+
 ## Implementation status and scope
 
 This repository contains an implemented PHP HTTP application. Its entry point

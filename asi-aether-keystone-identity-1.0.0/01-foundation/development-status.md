@@ -2,6 +2,10 @@
 
 **Repository status: PHP application source is present. Runtime and deployment status are unverified.**
 
+The configured production hostname is
+`https://aether-keystone-identity.arybit.co.ke`; this does not establish a live
+deployment or production reachability.
+
 ## Evidence in this repository
 
 The application entry point is [`../../index.php`](../../index.php). PHP code

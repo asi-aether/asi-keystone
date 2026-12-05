@@ -3,7 +3,11 @@
 
 > **Scope and implementation note:** This is inherited AION architecture/design material, not a description of a running Keystone Identity API feature. The repository contains a PHP HTTP application: `index.php` bootstraps it, `Router/` defines routes, and feature code lives in `Authentication/`, `Admin/`, `User/`, `Finance/`, `Internal/`, `RequestContext/`, `Services/`, `Config/`, `Utils/`, `Exceptions/`, `Bots/`, `Research/`, and `System/`. Treat statements below as proposals unless a matching source file is cited. See `docs/README.md` for the source map.
 
-**Status: Proposed; no production endpoints, credentials, or live integration are defined.**
+**Status: Proposed; the Keystone Identity host is configured, but live integration is unverified.**
+
+The configured service hostname is
+`https://aether-keystone-identity.arybit.co.ke`. This identifies the intended
+host only; it does not define an integration contract or prove availability.
 
 ## Complementary responsibilities
 
@@ -75,7 +79,8 @@ Integrated and standalone behavior must state which provider supplies each contr
 
 Delegated identity format, token audience/expiry, service discovery, event transport,
 data residency, tenant model, and responsibility for durable workload state require
-joint maintainer and security review. No production URL is defined here.
+joint maintainer and security review. The configured host above does not change
+those open contract decisions.
 
 Related: [ADR-0002](../02-architecture/architectural-decisions/ADR-0002-aion-aether-boundary.md),
 [service contracts](../05-interfaces/service-contracts.md), [security](../07-security/README.md).
